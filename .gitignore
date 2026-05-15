@@ -1,0 +1,36 @@
+# ── Sistema Operativo ─────────────────────────────────────
+# Windows
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+# ── Editores ──────────────────────────────────────────────
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.swp
+
+# ── Logs ──────────────────────────────────────────────────
+*.log
+npm-debug.log*
+
+# ── Dependencias (por si se migra a Node en el futuro) ────
+node_modules/
+package-lock.json
+
+# ── Variables de entorno ──────────────────────────────────
+.env
+.env.local
+.env.production

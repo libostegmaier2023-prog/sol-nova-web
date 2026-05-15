@@ -1,0 +1,92 @@
+/*
+ * why-choose.css
+ * Sol Nova Tecnología — Sección "Por qué elegirnos" (Mobile-First)
+ */
+
+/* ── Base (mobile) ────────────────────────────────────────── */
+.why-choose {
+    padding: var(--space-3xl) var(--space-sm);
+    background: var(--color-bg);
+}
+
+.features-grid {
+    max-width: var(--max-width);
+    margin-inline: auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-lg);
+}
+
+.feature-item {
+    text-align: center;
+    padding: var(--space-md);
+}
+
+.feature-icon {
+    width: 80px;
+    height: 80px;
+    background: rgba(0, 217, 255, 0.1);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.25rem;
+    margin: 0 auto var(--space-md);
+    border: 2px solid rgba(0, 217, 255, 0.2);
+    transition: var(--transition-base);
+}
+
+.feature-item:hover .feature-icon {
+    background: rgba(0, 217, 255, 0.15);
+    border-color: var(--color-primary);
+    transform: scale(1.1);
+    box-shadow: 0 0 30px rgba(0, 217, 255, 0.3);
+}
+
+.feature-item h3 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 0.75rem;
+    letter-spacing: -0.5px;
+}
+
+.feature-item p {
+    color: var(--color-text-muted);
+    line-height: 1.8;
+    font-size: 1rem;
+}
+
+/* ── Tablet (768px+) ──────────────────────────────────────── */
+@media (min-width: 768px) {
+    .why-choose {
+        padding-inline: var(--space-lg);
+    }
+
+    .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--space-xl);
+    }
+}
+
+/* ── Desktop (1024px+) ────────────────────────────────────── */
+@media (min-width: 1024px) {
+    .features-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: var(--space-xl);
+    }
+
+    .feature-icon {
+        width: 90px;
+        height: 90px;
+        font-size: 2.75rem;
+        margin-bottom: 1.75rem;
+    }
+
+    .feature-item h3 {
+        font-size: 1.4rem;
+    }
+
+    .feature-item p {
+        font-size: 1.05rem;
+    }
+}

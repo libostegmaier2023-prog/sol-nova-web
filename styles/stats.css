@@ -1,0 +1,71 @@
+/*
+ * stats.css
+ * Sol Nova Tecnología — Sección de estadísticas (Mobile-First)
+ */
+
+/* ── Base (mobile) ────────────────────────────────────────── */
+.stats {
+    background: var(--color-bg-alt);
+    padding: var(--space-xl) var(--space-sm);
+    border-top: 1px solid rgba(0, 217, 255, 0.1);
+    border-bottom: 1px solid rgba(0, 217, 255, 0.1);
+}
+
+.stats-container {
+    max-width: var(--max-width);
+    margin-inline: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-lg);
+    text-align: center;
+}
+
+.stat-item h3 {
+    font-size: 2.25rem;
+    font-weight: 800;
+    color: var(--color-primary);
+    margin-bottom: 0.4rem;
+    text-shadow: 0 0 30px rgba(0, 217, 255, 0.5);
+}
+
+.stat-item p {
+    color: var(--color-text-muted);
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+/* ── Tablet (768px+) ──────────────────────────────────────── */
+@media (min-width: 768px) {
+    .stats {
+        padding: var(--space-xl) var(--space-lg);
+    }
+
+    .stat-item h3 {
+        font-size: 2.75rem;
+    }
+
+    .stat-item p {
+        font-size: 0.95rem;
+    }
+}
+
+/* ── Desktop (1024px+) ────────────────────────────────────── */
+@media (min-width: 1024px) {
+    .stats {
+        padding: var(--space-2xl) var(--space-lg);
+    }
+
+    .stats-container {
+        grid-template-columns: repeat(4, 1fr);
+        gap: var(--space-xl);
+    }
+
+    .stat-item h3 {
+        font-size: 3rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .stat-item p {
+        font-size: 1rem;
+    }
+}

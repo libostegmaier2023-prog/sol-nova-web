@@ -1,0 +1,240 @@
+/*
+ * hero.css
+ * Sol Nova Tecnología — Sección Hero (Mobile-First)
+ */
+
+/* ── Base (mobile) ────────────────────────────────────────── */
+.hero {
+    margin-top: 110px;
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    background: var(--color-bg);
+    position: relative;
+    overflow: hidden;
+    height: auto;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -20%;
+    width: 100%;
+    height: 150%;
+    background: radial-gradient(ellipse at center, rgba(0, 217, 255, 0.08) 0%, transparent 70%);
+    pointer-events: none;
+    animation: float 20s ease-in-out infinite;
+}
+
+.hero-container {
+    width: 100%;
+    max-width: var(--max-width);
+    margin-inline: auto;
+    padding: var(--space-xl) var(--space-sm);
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-xl);
+    align-items: center;
+    position: relative;
+    z-index: 1;
+    height: auto;
+}
+
+/* Hero content */
+.hero-content {
+    animation: fadeInUp 1s ease;
+}
+
+.hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-sm);
+    background: rgba(0, 217, 255, 0.1);
+    color: var(--color-primary);
+    padding: var(--space-md) 1.5rem;
+    border-radius: var(--radius-pill);
+    font-size: 0.95rem;
+    font-weight: 600;
+    margin-bottom: 2rem;
+    border: 1px solid rgba(0, 217, 255, 0.2);
+}
+
+/* Logo dentro del badge — sin inline styles */
+.hero-badge-icon {
+    width: 56px;
+    height: 56px;
+    object-fit: contain;
+    flex-shrink: 0;
+    mix-blend-mode: multiply;
+    background-color: transparent;
+    border: none;
+    opacity: 1;
+    filter: drop-shadow(0px 0px 15px rgba(255, 215, 0, 0.5)) brightness(1.3);
+}
+
+.hero h1 {
+    font-size: 2.4rem;
+    font-weight: 800;
+    line-height: 1.15;
+    margin-bottom: 1.5rem;
+    letter-spacing: -1px;
+}
+
+.hero h1 .highlight {
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-accent) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.hero-subtitle {
+    font-size: 1.05rem;
+    color: var(--color-text-muted);
+    margin-bottom: var(--space-lg);
+    line-height: 1.7;
+    font-weight: 400;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: var(--space-sm);
+    flex-wrap: wrap;
+}
+
+/* Hero visual — cards */
+.hero-visual {
+    animation: fadeInRight 1s ease;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-sm);
+}
+
+.hero-card {
+    background: var(--color-bg-card);
+    padding: var(--space-md);
+    border-radius: var(--radius-lg);
+    border: 1px solid rgba(0, 217, 255, 0.1);
+    transition: var(--transition-base);
+}
+
+.hero-card:hover {
+    border-color: rgba(0, 217, 255, 0.3);
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 217, 255, 0.2);
+}
+
+.hero-card-icon {
+    font-size: 2rem;
+    margin-bottom: 0.75rem;
+}
+
+.hero-card h3 {
+    font-size: 1rem;
+    margin-bottom: 0.4rem;
+    font-weight: 600;
+}
+
+.hero-card p {
+    font-size: 0.85rem;
+    color: var(--color-text-muted);
+    line-height: 1.5;
+}
+
+/* ── Tablet (768px+) ──────────────────────────────────────── */
+@media (min-width: 768px) {
+    .hero {
+        margin-top: 150px;
+        min-height: 92vh;
+    }
+
+    .hero-container {
+        padding: var(--space-2xl) var(--space-lg);
+        gap: var(--space-xl);
+    }
+
+    .hero h1 {
+        font-size: 3rem;
+        letter-spacing: -1.5px;
+    }
+
+    .hero-subtitle {
+        font-size: 1.2rem;
+    }
+
+    .hero-card {
+        padding: 1.75rem;
+    }
+
+    .hero-card-icon {
+        font-size: 2.25rem;
+    }
+
+    .hero-card h3 {
+        font-size: 1.05rem;
+    }
+
+    .hero-card p {
+        font-size: 0.9rem;
+    }
+
+    .hero-badge-icon {
+        width: 64px;
+        height: 64px;
+    }
+}
+
+/* ── Desktop (1024px+) ────────────────────────────────────── */
+@media (min-width: 1024px) {
+    .hero {
+        margin-top: 180px;
+        min-height: 95vh;
+    }
+
+    .hero-container {
+        grid-template-columns: 1.1fr 0.9fr;
+        gap: 5rem;
+        padding: 4rem var(--space-lg);
+    }
+
+    .hero h1 {
+        font-size: 4rem;
+        line-height: 1.1;
+        letter-spacing: -2px;
+    }
+
+    .hero-subtitle {
+        font-size: 1.35rem;
+        margin-bottom: var(--space-xl);
+    }
+
+    .hero-grid {
+        gap: var(--space-md);
+    }
+
+    .hero-card {
+        padding: var(--space-lg);
+    }
+
+    .hero-card-icon {
+        font-size: 2.5rem;
+        margin-bottom: var(--space-sm);
+    }
+
+    .hero-card h3 {
+        font-size: 1.1rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .hero-card p {
+        font-size: 0.9rem;
+    }
+
+    .hero-badge-icon {
+        width: 72px;
+        height: 72px;
+    }
+}
