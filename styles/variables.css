@@ -1,0 +1,51 @@
+/*
+ * variables.css
+ * Sol Nova Tecnología — Design Tokens
+ * Define todas las custom properties del sistema de diseño.
+ */
+
+:root {
+    /* Brand Colors */
+    --color-primary:      #00D9FF;
+    --color-secondary:    #0099FF;
+    --color-accent:       #00FFAA;
+    --color-warning:      #FFB800;
+
+    /* Backgrounds */
+    --color-bg:           #0B0E1A;
+    --color-bg-alt:       #111827;
+    --color-bg-card:      #1A202C;
+
+    /* Text */
+    --color-text:         #FFFFFF;
+    --color-text-muted:   #94A3B8;
+
+    /* Typography */
+    --font-family:        'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+    /* Spacing scale */
+    --space-xs:   0.5rem;
+    --space-sm:   1rem;
+    --space-md:   1.5rem;
+    --space-lg:   2rem;
+    --space-xl:   3rem;
+    --space-2xl:  4rem;
+    --space-3xl:  7rem;
+
+    /* Border radius */
+    --radius-sm:  6px;
+    --radius-md:  10px;
+    --radius-lg:  12px;
+    --radius-pill: 50px;
+
+    /* Transitions */
+    --transition-base: all 0.3s ease;
+
+    /* Max widths */
+    --max-width:      1280px;
+    --max-width-text: 800px;
+
+    /* Z-index scale */
+    --z-navbar:   1000;
+    --z-float:    1000;
+}

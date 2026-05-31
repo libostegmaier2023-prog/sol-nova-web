@@ -1,0 +1,149 @@
+/*
+ * services.css
+ * Sol Nova Tecnología — Sección Servicios (Mobile-First)
+ */
+
+/* ── Base (mobile) ────────────────────────────────────────── */
+.services {
+    padding: var(--space-3xl) var(--space-sm);
+    background: transparent;
+    position: relative;
+}
+
+.services::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 10% 10%, rgba(0,255,204,0.06), transparent 24%),
+                radial-gradient(circle at 90% 20%, rgba(123,0,255,0.05), transparent 20%);
+    pointer-events: none;
+    opacity: 0.7;
+    z-index: -1;
+}
+
+.services-grid {
+    max-width: var(--max-width);
+    margin-inline: auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-md);
+}
+
+.service-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background: transparent;
+    padding: var(--space-lg);
+    border-radius: var(--radius-lg);
+    transition: var(--transition-base);
+    border: none;
+    overflow: visible;
+    gap: 0.75rem;
+}
+
+.service-card::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background: radial-gradient(circle at 15% 15%, rgba(0,255,204,0.1), transparent 30%),
+                radial-gradient(circle at 85% 20%, rgba(0,255,153,0.06), transparent 26%);
+    filter: blur(60px);
+    opacity: 0.55;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+}
+
+.service-icon {
+    font-size: 2.5rem;
+    display: inline-block;
+    filter: drop-shadow(0 0 18px rgba(0, 255, 204, 0.65)) drop-shadow(0 0 24px rgba(0, 255, 153, 0.18));
+    margin-bottom: 0;
+}
+
+.service-card h3 {
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin-bottom: 0.4rem;
+    letter-spacing: -0.5px;
+    text-align: center;
+}
+
+.service-card > p {
+    color: var(--color-text-muted);
+    margin-bottom: var(--space-sm);
+    line-height: 1.7;
+    font-size: 1rem;
+    max-width: 85%;
+    margin-inline: auto;
+    text-align: center;
+}
+
+.service-features {
+    list-style: none;
+    margin-bottom: var(--space-sm);
+}
+
+.service-features li {
+    padding: 0.5rem 0;
+    color: var(--color-text-muted);
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.service-features li::before {
+    content: '✓';
+    color: var(--color-primary);
+    font-weight: 700;
+    font-size: 1rem;
+    flex-shrink: 0;
+}
+
+/* ── Tablet (768px+) ──────────────────────────────────────── */
+@media (min-width: 768px) {
+    .services {
+        padding-inline: var(--space-lg);
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .service-card h3 {
+        font-size: 1.4rem;
+    }
+
+    .service-card > p {
+        font-size: 1.05rem;
+    }
+
+    .service-features li {
+        font-size: 0.95rem;
+    }
+}
+
+/* ── Desktop (1024px+) ────────────────────────────────────── */
+@media (min-width: 1024px) {
+    .service-card {
+        padding: 2.5rem;
+    }
+
+    .service-icon {
+        font-size: 3rem;
+        margin-bottom: var(--space-md);
+    }
+
+    .service-card h3 {
+        font-size: 1.5rem;
+        margin-bottom: var(--space-sm);
+    }
+}

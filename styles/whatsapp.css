@@ -1,0 +1,41 @@
+/*
+ * whatsapp.css
+ * Sol Nova Tecnología — Botón flotante de WhatsApp (Mobile-First)
+ */
+
+/* ── Base (mobile) ────────────────────────────────────────── */
+.whatsapp-float {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    color: #ffffff;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+    z-index: var(--z-float);
+    text-decoration: none;
+    transition: var(--transition-base);
+    animation: pulse 2s infinite;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 30px rgba(37, 211, 102, 0.6);
+}
+
+/* ── Desktop (1024px+) ────────────────────────────────────── */
+@media (min-width: 1024px) {
+    .whatsapp-float {
+        bottom: 30px;
+        right: 30px;
+        width: 65px;
+        height: 65px;
+        font-size: 2.25rem;
+    }
+}

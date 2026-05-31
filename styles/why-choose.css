@@ -1,0 +1,125 @@
+/*
+ * why-choose.css
+ * Sol Nova Tecnología — Sección "Por qué elegirnos" (Mobile-First)
+ */
+
+/* ── Base (mobile) ────────────────────────────────────────── */
+.why-choose {
+    padding: var(--space-3xl) var(--space-sm);
+    background: transparent;
+    position: relative;
+}
+
+.why-choose::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 20% 25%, rgba(0,255,204,0.06), transparent 22%),
+                radial-gradient(circle at 80% 15%, rgba(123,0,255,0.05), transparent 20%);
+    pointer-events: none;
+    opacity: 0.65;
+    z-index: -1;
+}
+
+.features-grid {
+    max-width: var(--max-width);
+    margin-inline: auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-lg);
+}
+
+.feature-item {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: var(--space-md);
+    background: transparent;
+    gap: 0.6rem;
+}
+
+.feature-item::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background: radial-gradient(circle at 50% 15%, rgba(0,255,204,0.1), transparent 30%);
+    filter: blur(50px);
+    opacity: 0.45;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.feature-icon {
+    width: 80px;
+    height: 80px;
+    background: transparent;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.25rem;
+    margin-bottom: 0;
+    border: none;
+    transition: var(--transition-base);
+    filter: drop-shadow(0 0 18px rgba(0, 255, 204, 0.65));
+}
+
+.feature-item:hover .feature-icon {
+    transform: scale(1.1);
+}
+
+.feature-item h3 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 0.3rem;
+    letter-spacing: -0.5px;
+    color: #f8feff;
+    text-align: center;
+}
+
+.feature-item p {
+    color: var(--color-text-muted);
+    line-height: 1.8;
+    font-size: 1rem;
+    max-width: 85%;
+    margin-inline: auto;
+    text-align: center;
+}
+
+/* ── Tablet (768px+) ──────────────────────────────────────── */
+@media (min-width: 768px) {
+    .why-choose {
+        padding-inline: var(--space-lg);
+    }
+
+    .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--space-xl);
+    }
+}
+
+/* ── Desktop (1024px+) ────────────────────────────────────── */
+@media (min-width: 1024px) {
+    .features-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: var(--space-xl);
+    }
+
+    .feature-icon {
+        width: 90px;
+        height: 90px;
+        font-size: 2.75rem;
+        margin-bottom: 1.75rem;
+    }
+
+    .feature-item h3 {
+        font-size: 1.4rem;
+    }
+
+    .feature-item p {
+        font-size: 1.05rem;
+    }
+}
