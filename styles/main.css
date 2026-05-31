@@ -1,0 +1,26 @@
+/*
+ * main.css
+ * Sol Nova Tecnología — Archivo maestro de estilos
+ *
+ * ÚNICO archivo referenciado desde index.html.
+ * Importa todos los módulos en orden de dependencia:
+ * 1. Tokens/variables (sin depender de nada)
+ * 2. Animaciones (sin depender de nada)
+ * 3. Base/reset (usa variables)
+ * 4. Componentes por sección (usan variables + base)
+ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+@import './variables.css';
+@import './animations.css';
+@import './base.css';
+@import './navbar.css';
+@import './hero.css';
+@import './stats.css';
+@import './services.css';
+@import './products.css';
+@import './why-choose.css';
+@import './contact.css';
+@import './footer.css';
+@import './whatsapp.css';
